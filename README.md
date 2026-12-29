@@ -150,4 +150,6 @@ python demo.py --image examples/palm.png --checkpoint runs/uaa/final.pth \
 
 ## License
 
-[MIT](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Apache License 2.0](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+Copyright (c) 2025 Jianlong Jin and UAA contributors.
